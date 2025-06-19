@@ -1,5 +1,7 @@
-Project Personas
+# Project 4
 
-Below are the personas created for our date coordination app:
+## Personas
 
 - [Josh – College Club President](./Josh-Persona)
+
+- [Henry - a financial reporter](./Henry,-a-financial-reporter)
