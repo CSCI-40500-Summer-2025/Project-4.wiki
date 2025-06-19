@@ -41,9 +41,9 @@ attendees and have it give her a report that shows which dates all must have att
 
 ## User Stories
 
-1. As Mary, I want to assign priority levels (e.g., CEO = 10, paralegal = 6) to automate scheduling around critical attendees.
+1. As a secretary, I want to assign priority levels (e.g., CEO = 10, paralegal = 6) to automate scheduling around critical attendees.
 
-2. As Mary, I want to see a warning if a high-priority attendee declines, so I can adjust immediately.
+2. As a secretary, I want to see a warning if a high-priority attendee declines, so I can adjust immediately.
 
-As Mary, I want to block buffer time before/after meetings for her boss to prep/debrief.
+3. As a secretary, I want to block buffer time before/after meetings for her boss to prep/debrief.
 
