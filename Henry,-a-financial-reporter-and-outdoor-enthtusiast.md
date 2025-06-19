@@ -26,7 +26,8 @@ Basic RSVP tools have not been helpful, because while they are supposed to simpl
 
 # User Stories
 
-### As a financial manager, I need to create meetings that have the experts required to do the job, while keeping the meeting size to a minimum.
+### Story 1: Meetings
+As a financial manager, I need to create meetings that have the experts required to do the job, while keeping the meeting size to a minimum.
 
 ### 
 
