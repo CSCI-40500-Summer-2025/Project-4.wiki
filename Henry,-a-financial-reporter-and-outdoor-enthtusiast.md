@@ -29,6 +29,7 @@ Basic RSVP tools have not been helpful, because while they are supposed to simpl
 ### Story 1: Meetings
 As a financial manager, I need to create meetings that have the experts required to do the job, while keeping the meeting size to a minimum.
 
-### 
+### Story 2: Camping
+As an outdoor enthusiast, I want to find a common time my friends can set aside their family obligations.
 
 ### 
