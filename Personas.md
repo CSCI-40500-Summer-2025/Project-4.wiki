@@ -6,4 +6,4 @@
 
 - [Henry - a financial reporter](./Henry,-a-financial-reporter)
 
-- [Mary - a secretary](./Henry,-a-financial-reporter)
+- [Mary - a secretary](./Mary,-a-secretary)
