@@ -1,4 +1,4 @@
-# Henry, a financial reporter.
+# Henry, a financial reporter and outdoor enthusiast
 
 Henry, aged 41, works for large banking corporations and provides reports according to government regulations. He finished his undergraduate degree in finances just shy of 2 decades ago and has worked in and out of large cities since. He was born in NJ, and spend most of his life in the metro area while pursuing his career and interests. While he lived in NY he also pursued activism and participated in the Occupy Wall Street protests. He currently works mostly remote out of his home in a rural area of New England.
 
