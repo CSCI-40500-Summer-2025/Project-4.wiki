@@ -32,4 +32,5 @@ As a financial manager, I need to create meetings that have the experts required
 ### Story 2: Camping
 As an outdoor enthusiast, I want to find a common time my friends can set aside their family obligations.
 
-### 
+### Story 3: Repair
+As a motorsport enthusiast, I want to help my friends finish their projects or repairs so that we can enjoy more time riding.
